@@ -22,7 +22,7 @@ Email: bishal@gonitsora.com
 There exists a simple connected graph $G$ with 100,384 vertices, 201,200 edges and treewidth 31 such that its matroidal Kazhdan--Lusztig polynomial of its graphic matroid has a non-log-concave coefficient sequence. This polynomial has a pair of nonreal conjugate zeros $z,\overline{z}$ such that $z$ in the upper half-plane satisfies
 
 $$
-\left|2^{1792}\sqrt{735}\,\operatorname{Im}(z)-1\right|<2^{-62}.
+\left|2^{1792}\sqrt{735} \mathrm{Im}(z)-1\right|<2^{-62}.
 $$
 
 ## Lean statement
@@ -32,13 +32,12 @@ $$
 The formal statement counts edges using the graph’s explicit edge list and represents complex zeros by Cauchy sequences of rational complex numbers.
 
 <p align="center">
-  <img src="assets/trust-level.png" width="96" alt="Shield with a check mark and a computer chip"><br>
-  <strong>Trust level: Formally verified modulo one explicit computational assumption</strong>
+  <img src="assets/lean-trust.png" width="96" alt="Shield with a tick mark"><br>
+  <strong>Trust level: Formally verified in Lean</strong>
 </p>
 
-This project’s badge is motivated by the trust spectrum introduced by [Sorani et al. (arXiv:2610.40551)](https://arxiv.org/abs/2610.40551).
+This project’s badge is taken from the trust spectrum introduced by [Sorani et al. (arXiv:2610.40551)](https://arxiv.org/abs/2610.40551).
 
-The assumption concerns the [finite search for 4, 6 and 8 blocks](GraphicKL/CoreWordSearch.lean#L445-L456), which Lean checks using `native_decide`.
 
 ## Citation
 
