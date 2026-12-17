@@ -48,8 +48,7 @@ repository using the following BibTeX entry.
 ```bibtex
 @misc{GraphicKL2026,
   author       = {Deb, Bishal},
-  title        = {A Graphic {Kazhdan--Lusztig} Polynomial
-                  with a Nonreal Zero},
+  title        = {A graphic matroid with nonreal {Kazhdan--Lusztig} zeroes},
   year         = {2026},
   howpublished = {GitHub repository},
   url          = {https://github.com/USERNAME/nonrealrooted-KL-graphic},
