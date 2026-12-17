@@ -1,0 +1,6 @@
+name = "GraphicKLCertificate"
+version = "0.1.0"
+defaultTargets = ["GraphicKL"]
+
+[[lean_lib]]
+name = "GraphicKL"
