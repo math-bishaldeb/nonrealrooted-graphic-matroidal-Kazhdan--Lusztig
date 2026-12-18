@@ -25,6 +25,15 @@ $$
 \left|2^{1792}\sqrt{735} \mathrm{Im}(z)-1\right|<2^{-62}.
 $$
 
+
+## Description of the graph $G$
+
+The graph $G$ is constructed as follows. Start with a clique on 32 vertices and arrange its vertices into a $4\times 8$ grid.
+For each pair of distinct vertices in the same row, attach 32 new vertices, each adjacent to both vertices of the pair.
+For each pair of distinct vertices in the same column, do nothing.
+For each pair of vertices whose row and column indices differ, attach 288 new vertices, each adjacent to both vertices of the pair.
+
+
 ## Lean statement
 
 [GraphicKL.LocatedWitness.main](GraphicKL/LocatedWitness.lean#L202-L206) · Lean 4.36.0
